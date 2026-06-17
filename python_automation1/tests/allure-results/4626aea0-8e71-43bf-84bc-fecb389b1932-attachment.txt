@@ -1,0 +1,9 @@
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action navigate_to with arguments ('https://www.facebook.com',)
+[32mINFO    [0m tests:utils.py:28 navigate to https://www.facebook.com
+[32mINFO    [0m LoginPage:utils.py:28 Performing login
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action type_text with arguments ('sugandhak64@gmail.com',)
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action type_text with arguments ('',)
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action click_element with arguments ()
+[1m[31mERROR   [0m LoginPage:utils.py:37 login failed
+[1m[31mERROR   [0m AooValidation:utils.py:37 error validation failed
+[32mINFO    [0m tests:utils.py:28 closing browser

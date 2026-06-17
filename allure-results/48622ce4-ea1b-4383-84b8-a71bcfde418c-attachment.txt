@@ -1,0 +1,53 @@
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action navigate_to with arguments ('https://www.facebook.com',)
+[32mINFO    [0m tests:utils.py:28 navigate to https://www.facebook.com
+[32mINFO    [0m LoginPage:utils.py:28 Performing login
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action type_text with arguments ('',)
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action type_text with arguments ('Password@',)
+[32mINFO    [0m LoginPage:utils.py:28 Execution Action click_element with arguments ()
+[32mINFO    [0m LoginPage:utils.py:28 Login attempt completed, validating error message
+[32mINFO    [0m AooValidation:utils.py:28 Current URL: https://www.facebook.com/
+[32mINFO    [0m AooValidation:utils.py:28 Page Content: Logged in on your phone?
+Scan with your phone's camera and confirm that the codes match.
+HAZ-XPL-AFXS
+Log in to Facebook
+Email address or mobile number
+The email address or mobile number you entered isn't connected to an account. Find your account and log in.
+Password
+Log in
+Forgotten password?
+Create new account
+English (UK)
+ಕನ್ನಡ
+اردو
+मराठी
+తెలుగు
+हिन्दी
+தமிழ்
+More languages…
+Sign up
+Log in
+Messenger
+Facebook Lite
+Video
+Meta Pay
+Meta Store
+Meta Quest
+Ray-Ban Meta
+Meta AI
+Instagram
+Threads
+Privacy Policy
+Privacy Centre
+About
+Create ad
+Create Page
+Developers
+Careers
+Cookies
+AdChoices
+Terms
+Help
+Contact uploading and non-users
+Meta © 2026
+Input Email address or mobile number is invalid.
+[32mINFO    [0m tests:utils.py:28 closing browser
