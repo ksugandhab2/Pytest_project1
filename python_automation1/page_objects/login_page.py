@@ -40,6 +40,7 @@ class LoginPage(BasePage):
         # if username field is still visible after submit, assume login failed
         # try:
         self.page.wait_for_load_state("networkidle")
+        print(f"\nURL after login: {self.page.url}")
         if self.login_button.is_visible():
             # log_message(self.logger, "login failed", level=LogLevel.ERROR)
             log_message(

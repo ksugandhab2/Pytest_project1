@@ -1,4 +1,4 @@
 pytest
 playwright
 pytest-playwright
-allure-pytest
+allure-pytescd 

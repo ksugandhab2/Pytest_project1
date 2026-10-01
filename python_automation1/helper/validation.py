@@ -107,9 +107,12 @@ class AooValidation(BasePage):
     #         ) from e
     def validate_user_failed_login(self, expected_error_message):
         print(f"\nCurrent URL: {self.page.url}")
+        with open("debug.html", "w", encoding="utf-8") as f:
+            f.write(self.page.content())
+
         if "two_step_verification" in self.page.url:
                 pytest.skip(
-                "Facebook redirected to two_step_verification flow"
+                "Facebook redirected to two_step_verification flow,URL={self.page.url}"
                 )
         login_button = self.login_page.login_button
         error_message = self.login_page.get_error_message(
@@ -117,31 +120,31 @@ class AooValidation(BasePage):
         )
 
         try:
-            log_message(
-                self.logger,
-                f"Current URL: {self.page.url}",
-                LogLevel.INFO
-            )   
+        #     log_message(
+        #         self.logger,
+        #         f"Current URL: {self.page.url}",
+        #         LogLevel.INFO
+        #     )   
 
-            print(f"\nCurrent URL: {self.page.url}")
-            print(f"\nPage Title: {self.page.title()}")
+        #     print(f"\nCurrent URL: {self.page.url}")
+        #     print(f"\nPage Title: {self.page.title()}")
 
-         # Save current page HTML for debugging
-            with open("debug.html", "w", encoding="utf-8") as f:
-                f.write(self.page.content())
+        #  # Save current page HTML for debugging
+        #     with open("debug.html", "w", encoding="utf-8") as f:
+        #         f.write(self.page.content())
 
-            print(f"\nCurrent URL: {self.page.url}")
-            print("\nLogin Button Count:", login_button.count())
-            print("\nError Message Count:", error_message.count())
+        #     print(f"\nCurrent URL: {self.page.url}")
+        #     print("\nLogin Button Count:", login_button.count())
+        #     print("\nError Message Count:", error_message.count())
             expect(login_button).to_be_visible(timeout=10000)
             expect(error_message).to_be_visible(timeout=10000)
 
         except Exception as e:
-            log_message(
-                self.logger,
-                f"Validation failed. Current URL: {self.page.url}",
-                LogLevel.ERROR
-            )
+            # log_message(
+            #     self.logger,
+            #     f"Validation failed. Current URL: {self.page.url}",
+            #     LogLevel.ERROR
+            # )
 
             take_screenshot(
                 self.page,
